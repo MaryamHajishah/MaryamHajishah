@@ -1,7 +1,7 @@
-<a href="https://www.linkedin.com/in/maryam-hajishah-9a7807139"><img alt="Maryam Hajishah, AI Engineer / Platform Engineer, taking AI to production." src="assets/banner.svg" width="100%"></a>
+<a href="https://www.linkedin.com/in/maryam-hajishah/"><img alt="Maryam Hajishah, AI Engineer / Platform Engineer, taking AI to production." src="assets/banner.svg" width="100%"></a>
 
 <p>
-  <a href="https://www.linkedin.com/in/maryam-hajishah-9a7807139"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Maryam%20Hajishah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/maryam-hajishah/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Maryam%20Hajishah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://maryamhajishah.github.io"><img alt="Website: maryamhajishah.github.io" src="https://img.shields.io/badge/Website-maryamhajishah.github.io-0E1B33?style=for-the-badge"></a>
   <img alt="Open to platform and AI-platform roles" src="https://img.shields.io/badge/Open%20to-platform%20%26%20AI--platform%20roles-2E7D5B?style=for-the-badge">
 </p>
